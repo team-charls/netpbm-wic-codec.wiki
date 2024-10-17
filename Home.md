@@ -20,9 +20,10 @@ The different values are:
 
 Note: Using an asterisk (*) after the semicolons (;) can be used to identify the property as optional.
 
-
+A list which system properties are defined can be found in (3)
 
 # References
 
 1) https://nicolashollmann.de/blog/writing-portable-anymap/
 2) https://learn.microsoft.com/en-us/windows/win32/properties/props-system-proplist-fulldetails
+3) https://learn.microsoft.com/en-us/windows/win32/properties/image-bumper
