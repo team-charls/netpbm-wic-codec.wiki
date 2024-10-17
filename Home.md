@@ -13,10 +13,12 @@ example.
 
 The different values are:
 
-ExtendedTileInfo: this value defines which properties will be shown in the explorer view mode "Content"
-InfoTip: this value defines which properties will be shown in a the tooltip when hovering above the image.
-PreviewDetails: this value defines which properties will be shown in the right preview pane (when enabled) in Explorer
-FullDetails: Which information will be shown in the tab sheet "details" of the property dialog.
+- ExtendedTileInfo: this value defines which properties will be shown in the explorer view mode "Content"
+- InfoTip: this value defines which properties will be shown in a the tooltip when hovering above the image.
+- PreviewDetails: this value defines which properties will be shown in the right preview pane (when enabled) in Explorer
+- FullDetails: Which information will be shown in the tab sheet "details" of the property dialog.
+
+Note: Using an asterisk (*) after the semicolons (;) can be used to identify the property as optional.
 
 
 
